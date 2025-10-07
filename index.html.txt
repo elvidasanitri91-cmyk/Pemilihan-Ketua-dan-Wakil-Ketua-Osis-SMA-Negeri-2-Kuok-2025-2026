@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemilihan Ketua OSIS SMA NEGERI 2 KUOK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>PEMILIHAN KETUA & WAKIL KETUA OSIS ??</h1>
+        <p>SMA NEGERI 2 KUOK MASA BAKTI 2025/2026</p>
+    </header>
+
+    <main>
+        <section id="kandidat-section" class="card-section">
+            <h2>Pilih Pasangan Kandidat Terbaik Anda</h2>
+            <div id="kandidat-container" class="kandidat-grid">
+                </div>
+        </section>
+
+        <section id="progress-section" class="card-section">
+            <h2>Progress Pemilihan</h2>
+            <p>Target Suara Siswa: <span id="total-target">114</span></p>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar" style="width: 0%"></div>
+            </div>
+            <p>Total Suara Masuk: <span id="pemilih-memilih">0</span> (dari 114 suara siswa)</p>
+            <p class="small-text">Tombol hasil akhir akan muncul setelah **semua siswa (114 suara) memilih**.</p>
+        </section>
+
+        <section id="aksi-section" class="card-section">
+            <button id="lihat-hasil-btn" class="btn primary-btn" disabled>Lihat Hasil Akhir ??</button>
+            <p id="pesan-feedback" class="feedback-text"></p>
+        </section>
+
+        <section id="hasil-section" class="card-section hidden">
+            <h2>Hasil Akhir Pemilihan</h2>
+            <div id="hasil-container" class="hasil-list">
+                </div>
+            <button id="reset-btn" class="btn secondary-btn">Mulai Pemilihan Baru ??</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Panitia Pemilihan Ketua OSIS. Gunakan hak pilih Anda dengan bijak.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
